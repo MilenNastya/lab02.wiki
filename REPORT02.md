@@ -136,16 +136,57 @@
 
 ## PART1
 
+1. На сервисе [github.com](http://github.com/) был создан новый пустой репозиторий
+Был создан первый коммит, используя плохой стиль кода, был создан файл hello_world.cpp, сначала в локальной копии репозитория, затем перемещен в удаленный репозиторий
+
+
+
+![image](https://github.com/MilenNastya/lab02/assets/148059423/218f6a97-2838-4767-ae7f-23c6889ff3ef)
+
+
+
+![image](https://github.com/MilenNastya/lab02/assets/148059423/e8b8e746-acde-4dc2-90d4-e663c37c2e8b)
+
+
+
+![image](https://github.com/MilenNastya/lab02/assets/148059423/d476dd7b-6b34-4dd3-96c4-fcef4efcd873)
+
+
+
+![image](https://github.com/MilenNastya/lab02/assets/148059423/3bca9443-c5ab-4f3d-b04a-f3185e3527a8)
+
+
+
+![image](https://github.com/MilenNastya/lab02/assets/148059423/a87de9df-cda4-4239-a837-76925040339c)
+
+
+
+2.Исходный код был изменен так, чтобы программа через стандартный поток ввода запрашивалось имя пользователя. А в стандартный поток вывода печаталось сообщение Hello world from @name, где @name имя пользователя.
+
+
+![image](https://github.com/MilenNastya/lab02/assets/148059423/e4f3af37-5b52-4d5a-900b-d402439776f1)
+
+
+
+![image](https://github.com/MilenNastya/lab02/assets/148059423/a8aed035-8830-4db7-94c2-39b81bc1b67d)
+
+
+
+![image](https://github.com/MilenNastya/lab02/assets/148059423/d651e709-91ff-4b1e-8e45-4ed54b88d5be)
 
 
 
 
+![image](https://github.com/MilenNastya/lab02/assets/148059423/b07521b1-2ba8-4084-89ec-53dc1f72879f)
 
 
 
+## PART2
+
+1. В локальной копии репозитория была создана локальная ветка patch1
 
 
-
+![image](https://github.com/MilenNastya/lab02/assets/148059423/a27f686e-e502-4727-aa5b-aeae008581f5)
 
 
 
