@@ -183,13 +183,90 @@
 
 ## PART2
 
-1. В локальной копии репозитория была создана локальная ветка patch1
+1. Создание локальной ветки patch1:
+   - Открываем терминал или командную строку и переходим в директорию, где находится локальная копия репозитория.
+   - Вводим команду `git branch patch1` для создания локальной ветки patch1.
+   - Далее переключаемся на эту ветку с помощью команды `git checkout patch1`.
+
 
 
 ![image](https://github.com/MilenNastya/lab02/assets/148059423/a27f686e-e502-4727-aa5b-aeae008581f5)
 
 
+2.Внесение изменений в ветке patch1:
+   - Открываем файлы, в которых нужно исправить код и удалить `using namespace std;`.
+   - Вносим нужные изменения и сохраняем файлы.
+ Коммит и пуш локальной ветки в удалённый репозиторий:
+   - Добавляем изменения в индекс с помощью команды `git add .`.
+   - Коммитим изменения с помощью команды `git commit -m "Исправление кода и удаление using namespace std;"`.
+   - Пушим локальную ветку в удалённый репозиторий с помощью команды `git push origin patch1`.
+
+
+![image](https://github.com/MilenNastya/lab02/assets/148059423/8327b1c0-1b1a-436f-84e9-e2c0e7e94491)
+
+
+3. Проверка доступности ветки patch1 в удалённом репозитории:
+   - Открываем удалённый репозиторий в браузере и переходим на страницу с ветками.
+   - Убеждаемся, что ветка patch1 отображается в списке веток.
+
+
+![image](https://github.com/MilenNastya/lab02/assets/148059423/e411ff86-61de-44b0-b76e-6c2031fb4e4a)
 
 
 
+4.Было выполнено слияние patch1 и master
 
+
+![image](https://github.com/MilenNastya/lab02/assets/148059423/af1aef33-7c84-44be-b13d-3b8a2d171d7b)
+
+
+
+5.Была просмотрена история в локальной версии ветки master
+
+
+![image](https://github.com/MilenNastya/lab02/assets/148059423/9e35bfdb-18ce-44f9-b711-be8f80c763e7)
+
+
+
+6.Удаление локальной ветки patch1:
+    - Вводим команду `git branch -d patch1` для удаления локальной ветки patch1.
+
+
+![image](https://github.com/MilenNastya/lab02/assets/148059423/6cb95fff-c8d5-4221-add5-eb9869d94e04)
+
+
+
+## PART 3
+
+1.Была создана новая локальная ветка patch2. С помощью clang-format был изменен стиль кода
+
+![image](https://github.com/MilenNastya/lab02/assets/148059423/860a9e56-61e3-422a-8f19-3eb93f97d1c6)
+
+
+![image](https://github.com/MilenNastya/lab02/assets/148059423/fdda8de0-7211-45ae-ac78-554ec8f28fb9)
+
+
+2.После внесения изменений в код, сделала коммит и отправила его на удаленный репозиторий
+
+
+![image](https://github.com/MilenNastya/lab02/assets/148059423/0eb33bed-2c0f-4710-a5b7-3720dc6c564c)
+
+
+3. Затем создала pull request, сравнивая ветку "patch2" с веткой "master" на удаленном репозитории.
+
+
+![image](https://github.com/MilenNastya/lab02/assets/148059423/d35eb187-2d2c-4237-8de4-c6bda5af3246)
+
+
+4. Был локально выполнен pull.rebase, исправлены конфликты.
+
+
+![image](https://github.com/MilenNastya/lab02/assets/148059423/5561b574-fcb0-43d0-8e49-970b9274d48e)
+
+
+![image](https://github.com/MilenNastya/lab02/assets/148059423/ed7ec011-6fac-4337-827f-3b594b4b62dc)
+
+
+5.Вмержила pull - request patch2->master
+
+![image](https://github.com/MilenNastya/lab02/assets/148059423/864ca462-e460-4f8e-aa99-c1766707460f)
